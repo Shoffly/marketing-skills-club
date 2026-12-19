@@ -1,6 +1,7 @@
 ---
 name: second-order-finder
 description: Find when first-time buyers come back for a second order, which first products bring them back, and who to message now, using a Shopify orders export. Use when someone asks about repeat purchase rate, second orders, post-purchase timing, or one-time buyers.
+license: MIT
 ---
 
 # Second order finder

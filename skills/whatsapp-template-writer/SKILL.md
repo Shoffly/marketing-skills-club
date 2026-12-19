@@ -1,6 +1,7 @@
 ---
 name: whatsapp-template-writer
 description: Write WhatsApp Business message templates in English and Arabic and check them against Meta's format rules before submitting. Use when someone needs a WhatsApp template for carts, win-back, back in stock, order updates or offers, or asks why a template was rejected.
+license: MIT
 ---
 
 # WhatsApp template writer

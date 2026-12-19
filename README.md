@@ -43,4 +43,4 @@ Open an issue and describe the job you want done. Please don't attach real custo
 
 ---
 
-Built by [Nonito](https://nonito.io). Product names belong to their owners, who don't endorse this project.
+Licensed under [MIT](LICENSE). Built by [Nonito](https://nonito.io). Product names belong to their owners, who don't endorse this project.

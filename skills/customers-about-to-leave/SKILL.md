@@ -1,6 +1,7 @@
 ---
 name: customers-about-to-leave
 description: Find repeat customers who are late against their own buying rhythm, using a Shopify orders export. Use when someone asks who is about to churn, who stopped buying, who to win back, or who to message this week.
+license: MIT
 ---
 
 # Customers about to leave
