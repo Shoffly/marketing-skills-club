@@ -1,0 +1,14 @@
+{
+  "name": "back_in_stock_en",
+  "language": "en",
+  "category": "MARKETING",
+  "components": [
+    {"type": "BODY",
+     "text": "Hi {{1}}, you asked us to tell you when the {{2}} was back. It's in stock now, in your size.",
+     "example": {"body_text": [["Salma", "linen shirt"]]}},
+    {"type": "FOOTER", "text": "You asked for this alert on our website"},
+    {"type": "BUTTONS", "buttons": [
+      {"type": "URL", "text": "See it", "url": "https://example.com/products/{{1}}", "example": ["linen-shirt"]},
+      {"type": "QUICK_REPLY", "text": "Stop messages"}]}
+  ]
+}

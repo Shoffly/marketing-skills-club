@@ -1,0 +1,23 @@
+Orders used: 2,283   Customers: 882   Repeat customers: 306
+Period: 2025-10-21 to 2026-12-15 (420 days)
+Typical gap between orders: 25 days
+Left out, unpaid or fully refunded: 38
+Left out, cancelled: 31
+
+on time       128 customers         11,037 USD spent so far      82 accept marketing
+slipping       32 customers          2,761 USD spent so far      15 accept marketing
+gone quiet    146 customers         11,412 USD spent so far      94 accept marketing
+
+Top 10 slipping, by past spend (full addresses are only in the CSV)
+  cu***  spent      231  usually every  23 days  now  58 days  last: Single origin 250g
+  cu***  spent      204  usually every  32 days  now  88 days  last: Single origin 250g
+  cu***  spent      192  usually every  24 days  now  57 days  last: House blend 250g
+  cu***  spent      168  usually every  22 days  now  37 days  last: House blend 250g
+  cu***  spent      153  usually every  25 days  now  74 days  last: Single origin 250g
+  cu***  spent      153  usually every  22 days  now  50 days  last: Single origin 250g
+  cu***  spent      144  usually every  28 days  now  71 days  last: House blend 250g
+  cu***  spent      132  usually every  22 days  now  34 days  last: House blend 250g
+  cu***  spent      119  usually every  35 days  now 101 days  last: Single origin 250g
+  cu***  spent      119  usually every  37 days  now  77 days  last: Single origin 250g
+
+Saved 178 customers to customers-about-to-leave.csv

@@ -1,0 +1,14 @@
+{
+  "name": "back_in_stock_ar",
+  "language": "ar",
+  "category": "MARKETING",
+  "components": [
+    {"type": "BODY",
+     "text": "أهلاً {{1}}، طلبت نبلغك لما {{2}} يرجع. رجع دلوقتي ومقاسك موجود.",
+     "example": {"body_text": [["سلمى", "القميص الكتان"]]}},
+    {"type": "FOOTER", "text": "وصلتك الرسالة لأنك طلبت التنبيه من موقعنا"},
+    {"type": "BUTTONS", "buttons": [
+      {"type": "URL", "text": "شوف المنتج", "url": "https://example.com/products/{{1}}", "example": ["linen-shirt"]},
+      {"type": "QUICK_REPLY", "text": "إيقاف الرسائل"}]}
+  ]
+}

@@ -1,0 +1,18 @@
+Orders used: 2,283   Customers: 882   Period: 2025-10-21 to 2026-12-15
+Left out, unpaid or fully refunded: 38
+Left out, cancelled: 31
+First-time buyers with a full 90 days to return: 696
+Came back within 90 days: 264 (37.9%)
+
+Of those who came back: a quarter by day 21, half by day 26, three quarters by day 32
+Suggested test: first message on day 21, follow-up on day 32
+
+First product and share who came back (at least 30 first-time buyers)
+  House blend 250g                             371 buyers   45.0% came back
+  Single origin 250g                           166 buyers   42.2% came back
+  Pour-over kit                                 78 buyers   34.6% came back
+  Decaf 250g                                    61 buyers   26.2% came back
+  Gift box                                      98 buyers   11.2% came back
+
+One-time buyers between day 21 and day 32 now: 22 (15 accept marketing)
+Saved to ready-for-second-order.csv
