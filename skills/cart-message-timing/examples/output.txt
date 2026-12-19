@@ -1,0 +1,14 @@
+Checkouts left, with a full 7 days to return: 1,398
+Left out, before the first order in the file: 2
+Came back and bought: 262 (18.7%)
+
+Of the people who came back, how many had already returned
+  after  1 hour    29%  #########
+  after  4 hours   59%  ##################
+  after 12 hours   82%  #########################
+  after 24 hours   92%  ############################
+  after 48 hours   97%  #############################
+  after 72 hours   98%  #############################
+
+By 4 hours, at least half of them had returned without waiting longer.
+Suggested test: send the first message after 4 hours to one half, and after 1 hour to the other.

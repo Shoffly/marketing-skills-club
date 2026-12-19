@@ -1,0 +1,21 @@
+Answers read: 16   Questions: 4   Assistants: ChatGPT, Gemini
+WARNING: under 20 answers. AI answers change each time, so treat this as a first look.
+
+Who gets named
+  Demo Beans                    10 of 16 answers (62%)   named first: 8
+  Placeholder Coffee             5 of 16 answers (31%)   named first: 3
+  Sample Roasters                4 of 16 answers (25%)   named first: 2   <- you
+
+You, by assistant
+  ChatGPT                      3 of 8
+  Gemini                       1 of 8
+
+Questions where you were never named: 1 of 4
+  - Best coffee gift for someone who just bought a grinder?
+
+Sites the answers linked to most
+  guide.example                            6 answers
+  gifts.example                            4 answers
+  forum.example                            3 answers
+  demobeans.example                        1 answer
+  sampleroasters.example                   1 answer   <- your site

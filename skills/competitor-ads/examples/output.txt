@@ -1,0 +1,27 @@
+Ads: 48   Brands: Demo Beans 16, Placeholder Coffee 16, Example Roast 16
+Running 45+ days: 21   Newer: 27
+
+Hook                            long-running    newer   brands
+  proof                                  38%       7%        3
+  problem                                33%      19%        3
+  how it works                           14%       4%        3
+  new                                    10%      44%        3
+  price                                   5%      26%        3
+
+Offer                           long-running    newer   brands
+  none                                   48%      22%        3
+  bundle                                 33%       4%        3
+  percent off                            10%      56%        3
+  free shipping                          10%      19%        3
+
+Format                          long-running    newer   brands
+  video                                  71%      30%        3
+  image                                  14%      44%        3
+  carousel                               14%      26%        3
+
+Longest running
+   220 days  Demo Beans         proof                      none
+   214 days  Demo Beans         proof                      bundle
+   209 days  Example Roast      how it works               bundle
+   205 days  Example Roast      problem                    bundle
+   202 days  Example Roast      new                        percent off

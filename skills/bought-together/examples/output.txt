@@ -1,0 +1,11 @@
+Orders used: 1,548   Products: 8   Orders with 2+ products: 358 (23.1%)
+Left out, cancelled: 16
+Left out, unpaid or fully refunded: 36
+Left out, free items: Gift wrap
+
+Pairs bought together more than chance explains: 3
+  Table runner               + Linen napkins                 71 orders  (chance: 30)  49% of Table runner orders
+  Serving bowl               + Dinner plate set              60 orders  (chance: 24)  32% of Serving bowl orders
+  Candle holder              + Candle                        48 orders  (chance: 20)  59% of Candle holder orders
+
+Saved 3 pairs to bought-together.csv. It holds no customer details.

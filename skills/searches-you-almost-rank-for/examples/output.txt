@@ -1,0 +1,15 @@
+Searches in the export: 77   Your brand: 2   With 50+ impressions: 15
+
+Close to the top, position 4 to 20: 7
+  fresh coffee beans online                    position  8.6    1,840 impressions     21 clicks
+  coffee gift box                              position 11.4    1,310 impressions      9 clicks
+  decaf coffee beans                           position  7.1      960 impressions     14 clicks
+  coffee for iced latte                        position 13.2      820 impressions      4 clicks
+  pour over kit                                position  9.7      610 impressions      6 clicks
+  single origin coffee egypt                   position  4.8      540 impressions     31 clicks
+  how to store coffee beans                    position 16.3      450 impressions      3 clicks
+
+In the top 4 but under half your usual click rate (15.3%): 1
+  medium roast coffee                          position  3.2   1.6% click      380 impressions
+
+Saved 8 searches to almost-ranking.csv

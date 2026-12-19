@@ -1,0 +1,23 @@
+Products in the file: 74   Live in the store: 73
+
+Fix first
+  No description at all: 5
+    filters-0
+    filters-1
+  Same title in search as another product: 3
+    mug-white  (Stoneware mug)
+    mug-blue  (Stoneware mug)
+  Same description as another product: 3
+    mug-white  (shared by 3 products)
+    mug-blue  (shared by 3 products)
+  No product image: 1
+    gift-box
+
+Worth doing
+  Description under 20 words: 1
+    gift-box  (5 words)
+  Images with no alt text: 16
+    coffee-1  (1 of 1 images)
+    coffee-5  (1 of 1 images)
+
+Saved every product and problem to product-seo.csv

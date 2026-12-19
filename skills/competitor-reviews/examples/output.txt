@@ -1,0 +1,13 @@
+Reviews read: 252   Unhappy (3 stars or fewer): 104 about competitors, 22 about you
+Competitors: Placeholder Coffee 41, Demo Beans 34, Example Roast 29
+
+Complaint                    reviews   share   stores     you
+  late delivery                   28     28%   3 of 3      0%
+  stale coffee                    22     20%   3 of 3      9%
+  no reply                        22     20%   3 of 3     50%
+  weak packaging                  13     13%   3 of 3      5%
+  price                           12     12%   3 of 3     27%
+  wrong grind                      7      7%   2 of 3      9%
+
+Common for them, rare for you: late delivery, stale coffee, weak packaging
+Common for both, fix before you mention it: no reply, price, wrong grind
